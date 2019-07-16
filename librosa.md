@@ -13,5 +13,7 @@ y就是normalize過的signal amplitude
 ### time_to_frames  
 把時序空間轉換成STFT frames  
 ```
-librosa.time_to_frames
+librosa.time_to_frames([0,1,2], sr=sr)
 ```
+default hop_length = 512
+會把[0,1,2] 時間轉化成 t*sr/hop_length 
