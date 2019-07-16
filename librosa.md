@@ -1,3 +1,5 @@
+窗函數解釋  
+[python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
 librosa各function解析  
 ### load  
 讀取音頻的時間空間訊號
@@ -16,4 +18,13 @@ y就是normalize過的signal amplitude
 librosa.time_to_frames([0,1,2], sr=sr)
 ```
 default hop_length = 512
-會把[0,1,2] 時間轉化成 t*sr/hop_length 
+會把[0,1,2] 時間轉化成 t*sr/hop_length  
+  
+### stft  
+把時序空間的data轉換成頻率空間  
+```
+y, sr = librosa.load(path, sr)
+yf = librosa.stft(y) 
+```
+原本應該使用傅立葉轉換來做頻域分析, 但這樣一來就會完全失去對時間的變化  
+所以採用窗函數, 對固定的hop_length內取
