@@ -1,5 +1,6 @@
 窗函數解釋  
 [python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
+  
 librosa各function解析  
 ### load  
 讀取音頻的時間空間訊號
