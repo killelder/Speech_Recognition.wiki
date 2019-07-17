@@ -8,6 +8,7 @@ x是stft轉換後的data, m開始點到k點結束(窗長度L)
 * color magnitude  
 * use ![](http://latex.codecogs.com/gif.latex?10log_{10}(\left\|x[m;k]\right\|))會比較好(power in dBs)  
 * plot spectral slices one after another  
+  
 窗函數解釋  
 [python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
   
