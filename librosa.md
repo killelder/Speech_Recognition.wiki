@@ -4,7 +4,7 @@
 這樣就可以產生對不同時間點的FFT  
 ![DFT of each piece](http://latex.codecogs.com/gif.latex?x[m:k]=\sum_{n=0}^{L-1}x[m+n]e^{-j\frac{2\pi}{L}nk})  
 x是stft轉換後的data, m開始點到k點結束(窗長度L)  
-如果要把stft轉換成spectrogram  
+如果要把stft轉換成spectrogram(頻率強度 vs 時間)  
 * color magnitude  
 * use ![](http://latex.codecogs.com/gif.latex?10log_{10}(\left\|x[m;k]\right\|))會比較好(power in dBs)  
 * plot spectral slices one after another  
