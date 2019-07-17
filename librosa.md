@@ -32,3 +32,4 @@ yf = librosa.stft(y)
 即可得到在該時間點的頻譜分析  
 窗越小, 時域解析度好, 但頻域解析度差  
 窗越大, 時域解析度差, 但頻域解析度好  
+預設是hann 窗函數, 可以參考wiki的解說[wiki hann窗函數](https://zh.wikipedia.org/wiki/%E7%AA%97%E5%87%BD%E6%95%B0#Hann%E7%AA%97)  
