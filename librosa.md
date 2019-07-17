@@ -2,7 +2,7 @@
 會完全失去時域的變化  
 所以採用STFT, 對一部分的時間做FFT  
 這樣就可以產生對不同時間點的FFT  
-$$x_1$$
+![](http://latex.codecogs.com/gif.latex?\\frac{1}{1+sin(x)})
 
 窗函數解釋  
 [python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
