@@ -10,7 +10,7 @@ x是stft轉換後的data, m開始點到k點結束(窗長度L)
 * plot spectral slices one after another  
   
 如果我們已知system clock, 我們可以標註the axis  
-* highest positive frequency: ![](http://latex.codecogs.com/gif.latex?F_{s}/2)) HZ  
+* highest positive frequency: ![](http://latex.codecogs.com/gif.latex?F_{s}/2) HZ  
 * frequency resolution: ![](http://latex.codecogs.com/gif.latex?F_{s}/L) HZ  
 * frequency resolution: ![](http://latex.codecogs.com/gif.latex?LT_{s}) HZ  
 窗函數解釋  
