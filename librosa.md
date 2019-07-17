@@ -2,7 +2,7 @@
 會完全失去時域的變化  
 所以採用STFT, 對一部分的時間做FFT  
 這樣就可以產生對不同時間點的FFT  
-![](http://latex.codecogs.com/gif.latex?x[m:k] =)
+![](http://latex.codecogs.com/gif.latex?x[m:k]=)
 ![](http://latex.codecogs.com/gif.latex?\sum_{i=1}^{n}x_i^2)
 窗函數解釋  
 [python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
