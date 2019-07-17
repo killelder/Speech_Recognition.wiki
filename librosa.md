@@ -24,6 +24,8 @@ default hop_length = 512
 ### stft  
 把時序空間的data轉換成頻率空間  
 可以參考這影片[STFT](https://www.youtube.com/watch?v=RvKyTCx04u4)  
+[STFT2](https://www.youtube.com/watch?v=g1_wcbGUcDY)  
+
 ```
 y, sr = librosa.load(path, sr)
 yf = librosa.stft(y) 
