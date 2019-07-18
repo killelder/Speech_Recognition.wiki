@@ -59,4 +59,4 @@ yf = librosa.stft(y)
 預設是hann 窗函數, 可以參考wiki的解說[wiki hann窗函數](https://zh.wikipedia.org/wiki/%E7%AA%97%E5%87%BD%E6%95%B0#Hann%E7%AA%97)  
 window_size 是取幾個採樣點, 預設2048  
 因為窗函數都是對稱結構, w(-t) = w(t)  
-轉出來的會是1025的shape, 因為是
+轉出來的會是1025的shape, 1024是2048/2, 多出來的1應該是0  
