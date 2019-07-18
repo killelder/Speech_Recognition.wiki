@@ -14,7 +14,7 @@ x是stft轉換後的data, m開始點到k點結束(窗長度L)
 * frequency resolution: ![](http://latex.codecogs.com/gif.latex?F_{s}/L) HZ (所以L越大frequency resolution越好)  
 * width of time slices: ![](http://latex.codecogs.com/gif.latex?LT_{s}) seconds (T是週期)  
   
-* time resolution : ![](http://latex.codecogs.com/gif.latex?\Delta t=L)
+* time resolution : ![](http://latex.codecogs.com/gif.latex?\Deltat=L)
 * frequency resolution
 窗函數解釋  
 [python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
