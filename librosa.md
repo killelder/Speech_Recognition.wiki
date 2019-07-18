@@ -24,7 +24,8 @@ x是stft轉換後的data, m開始點到k點結束(窗長度L)
 窗函數解釋  
 [python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
   
-librosa各function解析  
+-------------------------------------
+#librosa各function解析  
 ### load  
 讀取音頻的時間空間訊號
 ```
