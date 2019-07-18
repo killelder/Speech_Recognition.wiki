@@ -15,7 +15,9 @@ x是stft轉換後的data, m開始點到k點結束(窗長度L)
 * width of time slices: ![](http://latex.codecogs.com/gif.latex?LT_{s}) seconds (T是週期)  
   
 * time resolution : ![](http://latex.codecogs.com/gif.latex?{\Delta}t=L)
-* frequency resolution : ![](http://latex.codecogs.com/gif.latex?{2\pi}/L)
+* frequency resolution : ![](http://latex.codecogs.com/gif.latex?{\Delta}f={2\pi}/L)  
+* ![](http://latex.codecogs.com/gif.latex?{\Delta}t{\Delta}f={2\pi})  
+  
 窗函數解釋  
 [python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
   
