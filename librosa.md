@@ -18,6 +18,9 @@ x是stft轉換後的data, m開始點到k點結束(窗長度L)
 * frequency resolution : ![](http://latex.codecogs.com/gif.latex?{\Delta}f={2\pi}/L)  
 * ![](http://latex.codecogs.com/gif.latex?{\Delta}t{\Delta}f={2\pi})  
   
+可以參考這影片[STFT](https://www.youtube.com/watch?v=g1_wcbGUcDY)  
+或是比較hardcore一點的[STFT公式](https://www.youtube.com/watch?v=RvKyTCx04u4)  
+  
 窗函數解釋  
 [python 窗函數](http://blog.lisp4fun.com/2018/05/17/window)  
   
@@ -43,9 +46,6 @@ default hop_length = 512
   
 ### stft  
 把時序空間的data轉換成頻率空間  
-可以參考這影片[STFT](https://www.youtube.com/watch?v=RvKyTCx04u4)  
-[STFT2](https://www.youtube.com/watch?v=g1_wcbGUcDY)  
-
 ```
 y, sr = librosa.load(path, sr)
 yf = librosa.stft(y) 
